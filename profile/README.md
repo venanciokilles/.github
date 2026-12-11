@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Fala%2C+eu+sou+o+Ven%C3%A2ncio+%F0%9F%91%8B;Fundador+da+OtimizIA;Estudante+de+Inform%C3%A1tica;Construindo+com+IA+todo+dia+%F0%9F%A4%96" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Sou+o+Ven%C3%A2ncio+%F0%9F%91%8B;Fundador+da+OtimizIA;Estudante+de+Inform%C3%A1tica;Construindo+com+IA+todo+dia+%F0%9F%A4%96" alt="Typing SVG" />
 
 **Dev, estudante e fundador. Transformando ideia em produto com IA.**
 
