@@ -39,7 +39,7 @@
 ## 📬 Contato
 
 [![Site](https://img.shields.io/badge/Site-otimizia.tech-6D28D9?style=flat-square&logo=googlechrome&logoColor=white)](https://otimizia.tech)
-[![Email](https://img.shields.io/badge/Email-contato@otimizia.tech-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contato@otimizia.tech)
+[![Email](https://img.shields.io/badge/Email-contato@otimizia.tech-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:venancio@otimizia.tech)
 
 ---
 
