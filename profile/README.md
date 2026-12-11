@@ -16,8 +16,8 @@
 - 🎓 Estudo Informática no **IFRS Campus Rolante**
 - 🚀 Fundador do **[OtimizIA](https://github.com/otimizialtda)**, onde a gente faz automação com IA e sites que vendem
 - 🤖 Obcecado em automatizar o que dá pra automatizar
-- 🎮 Nas horas vagas, faço jogos (Roblox, Godot) com vibe coding
-- 🔵⚫⚪ Gremista até o fim
+- 🎮 Nas horas vagas, faço jogos (Roblox, Godot, Unreal) na mão (e com um pouquinho de vibe coding)
+- 🔵⚫⚪ Gremista
 
 ## 🛠️ Stack
 
