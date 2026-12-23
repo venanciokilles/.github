@@ -33,7 +33,7 @@
 
 - **OtimizIA:** automações com IA e sites pra negócio brasileiro
 - **Jogos:** protótipos em Godot e Roblox
-- **Estudos:** aprofundando em IA aplicada e desenvolvimento web
+- **Estudos:** aprofundando em IA aplicada e desenvolvimento de software
 
 ## 📬 Contato
 
