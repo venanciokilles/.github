@@ -31,8 +31,8 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ## 🔥 Em andamento...
 
-- **OtimizIA:** automações com IA e sites pra negócio brasileiro
-- **Jogos:** protótipos em Godot e Roblox
+- **OtimizIA:** automações com IA, apps mobile e sites pra negócio brasileiro
+- **Jogos:** CARNIFICINA e mais alguns protótipos...
 - **Estudos:** aprofundando em IA aplicada e desenvolvimento de software
 
 ## 📬 Contato
